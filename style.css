@@ -1,0 +1,70 @@
+
+body {
+    line-height: 1.6;
+     background-color: rgb(4, 4, 75);
+    color: whitesmoke;
+    scroll-behavior: smooth;
+}
+
+nav {
+    background-color: hsl(240, 90%, 15%);
+}
+
+.hero {
+    height: 100vh;
+    background-image: url("images/971.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+
+.hero h1 {
+    font-size: 5rem;
+    font-weight: bold;
+    animation: fadeIn 1s ease-in;
+}
+
+.hero p {
+    font-size: 2rem;
+    animation: fadeIn 1.5s ease-in;
+}
+
+
+.card, .card img {
+    background-blend-mode: color;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+
+.card:hover {
+    transform: scale(105%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+    -webkit-transform: scale(105%);
+    -moz-transform: scale(105%);
+    -ms-transform: scale(105%);
+    -o-transform: scale(105%);
+}
+
+.back-to-top {
+    margin-left: 1300px;
+}
+
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+    .hero p {
+        font-size: 1.2rem;
+    }
+}
